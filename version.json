@@ -1,6 +1,6 @@
 {
-  "latest_version": "5.0.0",
-  "download_url": "https://github.com/Gustiajisabdani/Update_relese_rtm_v4/releases/download/v.5.0.0/RTM_RIP_5.0.0_Setup.exe",
-  "release_notes": "pembaruan canvas, penambahan setup,chart icc, penambahan tombol maju untuk memotong kertas, penambahan load papper, dan perbaikan bug",
+  "latest_version": "5.0.1",
+  "download_url": "https://github.com/Gustiajisabdani/Update_relese_rtm_v4/releases/download/RTM-5.0.1/RTM_RIP_5.0.1_Setup.exe",
+  "release_notes": "perbaikan bug (bug fix) perbaikan auto render dll",
   "is_mandatory": false
 }
