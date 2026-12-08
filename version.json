@@ -1,15 +1,13 @@
 {
   "latest_version": "5.0.5",
   "download_url": "https://github.com/Gustiajisabdani/Update_relese_rtm_v4/releases/download/update_v5/Setup.exe",
-  "release_notes": "
-  Pembaruan RTM RIP Pro v5.0.5:
+  "release_notes": "Pembaruan RTM RIP Pro v5.0.5:
 • Katalog Printer & Driver: Dukungan 101 model printer Epson Indonesia (Mode Standard), katalog printer universal (ESC/P2, PCL, PS), driver kustom terenkripsi (.rtmdrv), Auto Composite Black (K->CMY), opsi Sheet/Check Paper/Borderless, dan mode L18050 90/90.
 • Kualitas Cetak & Warna: Presisi highlight 16-bit, 6-pass anti-banding blue-noise dithering, White Dither, perbaikan DTF White Underbase/Choking, RTM Dot-Gain Curve (ICC OFF & ON), serta dukungan i1Pro 3 Plus & i1Display Pro Plus di ICC Wizard.
 • Fitur Cerdas & Estimasi: Intelligent Color Advisor (Apply/Restore), estimasi waktu cetak (ETA) dan konsumsi tinta per file & Job Queue, Hot Folder, serta Auto Print.
 • Editor Kanvas & UI: Canvas Crop, Floating X/Y Size Bubble, perataan grup, Intelligent Space mendukung objek terrotasi, RIP Prepare Bubble, dan sidebar lebih ringkas.
 • Lisensi & Stabilitas: Pemisahan paket lisensi Standard vs Full (DTF/UV), spooler cetak Windows native yang lebih stabil, serta peningkatan keamanan aplikasi dan update.
-  
-  RTM RIP Pro v5.0.5 Update Notes:
+RTM RIP Pro v5.0.5 Update Notes:
 • Printer Catalog & Drivers: Added 101 Epson Indonesia models (Standard Mode), universal Non-GDI printer catalog (ESC/P2, PCL, PS), encrypted custom drivers (.rtmdrv), Auto Composite Black (K->CMY), Sheet/Check Paper/Borderless options, and L18050 90/90 mode.
 • Print & Color Quality: 16-bit highlight precision, 6-pass anti-banding blue-noise dithering, White Dither, improved DTF White Underbase/Choking, RTM Dot-Gain Curve (ICC OFF & ON), plus i1Pro 3 Plus & i1Display Pro Plus support in ICC Wizard.
 • Smart Tools & Estimates: Intelligent Color Advisor (Apply/Restore), streaming print ETA & ink consumption estimates per file and in Job Queue, Hot Folder, and Auto Print.
